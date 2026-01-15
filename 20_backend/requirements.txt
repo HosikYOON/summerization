@@ -1,0 +1,45 @@
+# FastAPI 및 웹 프레임워크
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# 데이터베이스
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.12.1
+
+# ML 모델 서빙
+torch==2.1.1
+transformers==4.35.2
+onnxruntime==1.16.3
+optimum[onnxruntime]==1.15.0
+
+# 유틸리티
+python-dotenv==1.0.0
+python-multipart==0.0.6
+
+# 로깅
+loguru==0.7.2
+
+# CORS
+python-jose[cryptography]==3.3.0
+
+# 모니터링
+prometheus-client==0.19.0
+prometheus-fastapi-instrumentator==6.1.0
+
+# 캐싱
+cachetools==5.3.2
+
+# HTTP 클라이언트
+httpx==0.25.2
+aiohttp==3.9.1
+
+# 데이터 검증
+email-validator==2.1.0
+
+# 테스팅
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
